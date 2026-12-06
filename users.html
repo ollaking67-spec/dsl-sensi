@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSL SENSI | User Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>DSL <span>SENSI</span></h2>
+<p>USER MANAGEMENT</p>
+</header>
+
+<section class="hero">
+<h1>USER <span>CONTROL</span></h1>
+<p>Manage DSL SENSI accounts</p>
+</section>
+
+<section class="generator">
+<h2>USER OVERVIEW</h2>
+<div class="result">
+<p>Total users: <b id="total">2</b></p>
+<p>Active users: <b id="active">1</b></p>
+<p>Suspended users: <b id="suspended">1</b></p>
+</div>
+
+<h3>REGISTERED USERS</h3>
+<p><small>DEMO RECORDS — NOT REAL CUSTOMERS</small></p>
+
+<div class="result" id="user1">
+<h3>Demo User 1</h3>
+<p>Email: user1@example.com</p>
+<p>Status: <b class="status">Active</b></p>
+<button onclick="changeStatus('user1', 'Suspended')">SUSPEND USER</button>
+</div>
+
+<div class="result" id="user2">
+<h3>Demo User 2</h3>
+<p>Email: user2@example.com</p>
+<p>Status: <b class="status">Suspended</b></p>
+<button onclick="changeStatus('user2', 'Active')">ACTIVATE USER</button>
+</div>
+
+<p><a href="owner-dashboard.html">BACK TO DASHBOARD</a></p>
+</section>
+
+<script>
+function changeStatus(id, status) {
+    const user = document.getElementById(id);
+    user.querySelector(".status").textContent = status;
+    user.querySelector("button").textContent =
+        status === "Active" ? "SUSPEND USER" : "ACTIVATE USER";
+    user.querySelector("button").onclick = function() {
+        changeStatus(id, status === "Active" ? "Suspended" : "Active");
+    };
+
+    const statuses = [...document.querySelectorAll(".status")];
+    document.getElementById("active").textContent =
+        statuses.filter(s => s.textContent === "Active").length;
+    document.getElementById("suspended").textContent =
+        statuses.filter(s => s.textContent === "Suspended").length;
+}
+</script>
+
+<footer>DSL SENSI © 2026 | OWNER PANEL</footer>
+</body>
+</html>

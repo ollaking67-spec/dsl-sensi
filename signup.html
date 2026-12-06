@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSL SENSI | Sign Up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>DSL <span>SENSI</span></h2>
+<p>CREATE YOUR ACCOUNT</p>
+</header>
+
+<section class="generator">
+<h2>JOIN DSL SENSI</h2>
+
+<form id="signupForm">
+<label>Full name</label>
+<input type="text" id="name" placeholder="Your full name" required>
+
+<label>Email address</label>
+<input type="email" id="email" placeholder="Your email" required>
+
+<label>Password</label>
+<input type="password" id="password" placeholder="Create a password" minlength="8" required>
+
+<button type="submit">CREATE ACCOUNT</button>
+</form>
+
+<p id="message"></p>
+
+<p>Already have an account?
+<a href="login.html">Log in</a>
+</p>
+</section>
+
+<footer>DSL SENSI © 2026</footer>
+
+
+<script>
+document.getElementById("signupForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    window.location.href = "payment.html";
+});
+</script>
+\n</body>
+</html>
+

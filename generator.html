@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSL SENSI | Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>DSL <span>SENSI</span></h2>
+<p>FREE FIRE SENSITIVITY GENERATOR</p>
+</header>
+
+<section class="hero">
+<h1>FIND YOUR <span>SENSI</span></h1>
+<p>Personalised starting settings for your device</p>
+</section>
+
+<section class="generator">
+<h2>DEVICE INFORMATION</h2>
+
+<label>Phone brand</label>
+<select id="brand" required>
+<option value="">Select brand</option>
+<option>Itel</option>
+<option>Tecno</option>
+<option>Infinix</option>
+<option>Samsung</option>
+<option>Redmi</option>
+<option>Oppo</option>
+<option>Vivo</option>
+<option>Other</option>
+</select>
+
+<label>Phone model</label>
+<input id="model" placeholder="e.g. Itel A60s" required>
+
+<label>RAM (GB)</label>
+<input id="ram" type="number" min="1" max="32" placeholder="e.g. 4" required>
+
+<label>DPI</label>
+<input id="dpi" type="number" min="1" max="1000" placeholder="Enter DPI">
+
+<button onclick="generateSensi()">GENERATE SENSITIVITY</button>
+
+<div id="result" class="result"></div>
+
+<p><a href="owner-dashboard.html">OWNER DASHBOARD</a></p>
+</section>
+
+<footer>DSL SENSI © 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSL SENSI | Payment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>DSL <span>SENSI</span></h2>
+<p>MONTHLY SUBSCRIPTION</p>
+</header>
+
+<section class="generator">
+<h2>UNLOCK YOUR SENSI</h2>
+
+<div class="result">
+<h1>₦500</h1>
+<p>30 DAYS ACCESS</p>
+</div>
+
+<h3>PAYMENT DETAILS</h3>
+<p>Bank: <b>OPay</b></p>
+<p>Account Name: <b>Bamgbose Olaniyi</b></p>
+<p>Account Number: <b>09158501319</b></p>
+
+<p>After making payment, submit your payment details below.</p>
+
+<form id="paymentForm">
+<label>Full name</label>
+<input type="text" placeholder="Your full name" required>
+
+<label>Your registered email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Amount paid</label>
+<input type="number" value="500" readonly>
+
+<label>Payment reference</label>
+<input type="text" placeholder="Enter transaction reference" required>
+
+<button type="submit">SUBMIT FOR VERIFICATION</button><p id="paymentDemoMessage"></p>
+</form>
+
+<div class="result">
+<h3>PAYMENT STATUS</h3>
+<p><b>Pending approval</b></p>
+<p>Your payment will be reviewed by the DSL SENSI owner.</p>
+<p>Access will be activated after approval.</p>
+</div>
+</section>
+
+<footer>DSL SENSI © 2026</footer>
+
+
+<script>
+document.getElementById("paymentForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Demo only: Payment submission is not connected yet. Please wait for the secure payment system.");
+});
+</script>
+\n
+<script>
+document.getElementById("paymentForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("paymentDemoMessage").textContent =
+      "Demo only: no payment was submitted. Secure database connection is still required.";
+});
+</script>
+</body>
+</html>
+	

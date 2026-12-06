@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSL SENSI | Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>DSL <span>SENSI</span></h2>
+<p>WELCOME BACK</p>
+</header>
+
+<section class="generator">
+<h2>LOGIN TO DSL SENSI</h2>
+
+<form id="loginForm">
+<label>Email address</label>
+<input type="email" id="email" placeholder="Your email" required>
+
+<label>Password</label>
+<input type="password" id="password" placeholder="Your password" required>
+
+<button type="submit">LOGIN</button>
+</form>
+
+<p id="message"></p>
+
+<p>Don't have an account?
+<a href="signup.html">Create one</a>
+</p>
+</section>
+
+<footer>DSL SENSI © 2026</footer>
+
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Demo only: password verification is not connected yet.");
+    window.location.href = "payment.html";
+});
+</script>
+</body>
+</html>
+o
+

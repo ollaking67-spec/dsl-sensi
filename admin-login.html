@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSL SENSI | Owner Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>DSL <span>SENSI</span></h2>
+<p>PRIVATE OWNER ACCESS</p>
+</header>
+
+<section class="generator">
+<h2>OWNER LOGIN</h2>
+<p>Authorised access only.</p>
+
+<form id="adminLogin">
+<label>Owner email</label>
+<input type="email" placeholder="Enter owner email" required>
+
+<label>Owner password</label>
+<input type="password" placeholder="Enter owner password" required>
+
+<button type="submit">ENTER DASHBOARD</button>
+</form>
+
+<p id="message"></p>
+</section>
+
+<footer>DSL SENSI © 2026</footer>
+
+
+<script>
+document.getElementById("adminLogin").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Admin login is a frontend demo. Secure owner authentication is not connected.");
+    window.location.href = "owner-dashboard.html";
+});
+</script>
+</body>
+</html>
